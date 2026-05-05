@@ -1,73 +1,124 @@
-# Welcome to your Lovable project
+# AGI Partners
 
-## Project info
+AGI Partners is a React-based website for a chartered accountancy and tax advisory firm. The site presents tax planning, GST and compliance, audit, business advisory, and NRI-focused tax and investment services in a modern, responsive interface.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+The app includes two main experiences:
 
-## How can I edit this code?
+- Home: firm overview, client metrics, income tax benefits, tax calculator, service categories, and calls to action.
+- NRI Portal: NRI tax and investment landing page, country-wise tax calculator, expression-of-interest form, service details, and contact section.
 
-There are several ways of editing your application.
+## Tech Stack
 
-**Use Lovable**
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn-ui and Radix UI components
+- React Router
+- TanStack Query
+- Vitest
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Project Structure
 
-Changes made via Lovable will be committed automatically to this repo.
+```text
+src/
+  components/
+    home/          Home page sections
+    nri/           NRI portal sections
+    ui/            Shared shadcn-ui components
+  hooks/           Shared React hooks
+  lib/             Utility helpers
+  pages/           Route-level pages
+  test/            Test setup and sample tests
+public/            Static assets
+```
 
-**Use your preferred IDE**
+## Getting Started
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Install Node.js first. Node 18 or newer is recommended.
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+Clone the repository:
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+git clone https://github.com/Anmol-0808/AGI.git
+cd AGI
+```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+Install dependencies:
 
-# Step 3: Install the necessary dependencies.
-npm i
+```sh
+npm install
+```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+Start the local development server:
+
+```sh
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+Vite will print a local URL, usually:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```text
+http://localhost:5173/
+```
 
-**Use GitHub Codespaces**
+Open that URL in your browser to view the app.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Available Scripts
 
-## What technologies are used for this project?
+Run the development server:
 
-This project is built with:
+```sh
+npm run dev
+```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Create a production build:
 
-## How can I deploy this project?
+```sh
+npm run build
+```
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+Preview the production build locally:
 
-## Can I connect a custom domain to my Lovable project?
+```sh
+npm run preview
+```
 
-Yes, you can!
+Run ESLint:
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+```sh
+npm run lint
+```
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Run tests once:
+
+```sh
+npm run test
+```
+
+Run tests in watch mode:
+
+```sh
+npm run test:watch
+```
+
+## Build Output
+
+Production files are generated in the `dist/` directory after running:
+
+```sh
+npm run build
+```
+
+The `dist/` folder is ignored by Git because it is generated output.
+
+## Notes for Contributors
+
+- Keep reusable UI pieces inside `src/components/ui`.
+- Add page-specific sections under `src/components/home` or `src/components/nri`.
+- Use Tailwind utility classes for styling.
+- Keep generated folders such as `node_modules/` and `dist/` out of commits.
+
+## Repository
+
+GitHub: https://github.com/Anmol-0808/AGI
