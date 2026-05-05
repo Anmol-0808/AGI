@@ -1,5 +1,4 @@
 import { useState } from "react";
-import LiveTicker from "@/components/LiveTicker";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/home/HeroSection";
 import ITRBenefits from "@/components/home/ITRBenefits";
@@ -18,7 +17,6 @@ const Index = () => {
 
   return (
     <div className="min-h-screen text-foreground">
-      <LiveTicker />
       <Navbar activeTab={activeTab} setActiveTab={setActiveTab} />
       
       <main>
