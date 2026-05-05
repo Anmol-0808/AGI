@@ -1,4 +1,5 @@
 import AGILogo from "./AGILogo";
+import ThemeToggle from "./ThemeToggle";
 
 interface NavbarProps {
   activeTab: 'home' | 'nri';
@@ -40,12 +41,15 @@ const Navbar = ({ activeTab, setActiveTab }: NavbarProps) => {
           </button>
         </div>
         
-        <a 
-          href="https://wa.me/918700856008" 
-          className="bg-primary hover:bg-primary/90 text-primary-foreground px-5 py-2 rounded-full font-medium transition-all hover:scale-105"
-        >
-          Get Started
-        </a>
+        <div className="flex items-center gap-2">
+          <a
+            href="https://wa.me/918700856008"
+            className="bg-primary hover:bg-primary/90 text-primary-foreground px-5 py-2 rounded-full font-medium transition-all hover:scale-105"
+          >
+            Get Started
+          </a>
+          <ThemeToggle />
+        </div>
       </div>
       
       {/* Mobile tabs */}

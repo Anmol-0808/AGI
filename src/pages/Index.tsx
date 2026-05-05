@@ -17,7 +17,7 @@ const Index = () => {
   const [activeTab, setActiveTab] = useState<'home' | 'nri'>('home');
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen text-foreground">
       <LiveTicker />
       <Navbar activeTab={activeTab} setActiveTab={setActiveTab} />
       

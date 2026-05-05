@@ -1,14 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
-
 @layer base {
   :root {
+    /* Soft light blue and blush background */
+    --background: 210 40% 98%;
+    --foreground: 222 47% 8%;
+    --page-background:
+      radial-gradient(circle at 12% 14%, hsl(205 95% 94% / 0.95), transparent 34%),
+      radial-gradient(circle at 88% 16%, hsl(350 90% 94% / 0.68), transparent 30%),
+      linear-gradient(180deg, hsl(210 40% 98%), hsl(205 55% 96%));
+
+    /* Cards */
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 8%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 8%;
+
+    /* Emerald primary */
+    --primary: 160 84% 39%;
+    --primary-foreground: 210 40% 98%;
+
+    /* Mist secondary */
+    --secondary: 210 30% 94%;
+    --secondary-foreground: 222 30% 18%;
+
+    --muted: 210 25% 92%;
+    --muted-foreground: 215 14% 42%;
+
+    /* Amber accent */
+    --accent: 38 92% 50%;
+    --accent-foreground: 222 47% 5%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 24% 88%;
+    --input: 214 24% 88%;
+    --ring: 160 84% 39%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --emerald: 160 84% 39%;
+    --emerald-soft: 160 60% 60%;
+    --cyan: 188 94% 43%;
+    --amber: 38 92% 50%;
+    --orange: 25 95% 53%;
+    --slate-dark: 222 47% 8%;
+    --slate-card: 0 0% 100%;
+    --slate-border: 214 24% 88%;
+
+    /* Gradients */
+    --gradient-emerald: linear-gradient(135deg, hsl(160 84% 39%), hsl(188 94% 43%));
+    --gradient-amber: linear-gradient(135deg, hsl(38 92% 50%), hsl(25 95% 53%));
+    
+    /* Shadows */
+    --shadow-glow-emerald: 0 18px 48px -28px hsl(160 84% 39% / 0.35);
+    --shadow-glow-amber: 0 18px 48px -28px hsl(38 92% 50% / 0.28);
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 30% 18%;
+    --sidebar-primary: 160 84% 39%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 38 92% 50%;
+    --sidebar-accent-foreground: 222 47% 5%;
+    --sidebar-border: 214 24% 88%;
+    --sidebar-ring: 160 84% 39%;
+  }
+
+  .dark {
     /* Dark slate background */
     --background: 222 47% 5%;
     --foreground: 210 40% 98%;
+    --page-background: hsl(222 47% 5%);
 
     /* Cards */
     --card: 222 40% 8%;
@@ -80,7 +149,9 @@
   }
 
   body {
-    @apply bg-background text-foreground antialiased;
+    @apply text-foreground antialiased;
+    background: var(--page-background);
+    background-attachment: fixed;
     font-family: 'Inter', sans-serif;
   }
 }
